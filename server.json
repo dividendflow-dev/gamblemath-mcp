@@ -1,10 +1,14 @@
-﻿{
+{
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "org.gamblemath/quant-lab",
-  "title": "GambleMath Quantitative Lab",
-  "description": "Deterministic quantitative gambling math, RTP variance telemetry across 4,362 slots, UKGC register exploration, and Monte Carlo probability calculators.",
-  "version": "1.0.0",
-  "websiteUrl": "https://gamblemath.org",
+  "title": "GambleMath & ZeroIllusion - Slot RTP, UKGC & CCID MCP Lab",
+  "description": "16-tool casino RTP (4,362 slots), UKGC register, ZeroIllusion CCID psychology & sociology MCP lab.",
+  "version": "2.0.0",
+  "websiteUrl": "https://gamblemath.org/developers",
+  "repository": {
+    "url": "https://github.com/dividendflow-dev/gamblemath-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://gamblemath.org/favicon.svg",
