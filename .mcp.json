@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gamblemath": {
+      "type": "http",
+      "url": "https://gamblemath.org/mcp"
+    }
+  }
+}
