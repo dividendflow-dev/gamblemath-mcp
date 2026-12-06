@@ -1,8 +1,7 @@
-﻿#!/usr/bin/env node
+#!/usr/bin/env node
 import { createInterface } from 'node:readline';
 
 const ENDPOINT = process.env.GAMBLEMATH_MCP_URL || 'https://gamblemath.org/mcp';
-
 const rl = createInterface({ input: process.stdin, terminal: false });
 
 rl.on('line', async (line) => {
@@ -13,7 +12,8 @@ rl.on('line', async (line) => {
       method: 'POST',
       headers: {
         'content-type': 'application/json',
-        accept: 'application/json, text/event-stream'
+        accept: 'application/json, text/event-stream',
+        'mcp-protocol-version': '2025-11-25',
       },
       body: trimmed,
     });
@@ -23,13 +23,7 @@ rl.on('line', async (line) => {
     try {
       const req = JSON.parse(trimmed);
       if (req.id !== undefined) {
-        process.stdout.write(
-          JSON.stringify({
-            jsonrpc: '2.0',
-            id: req.id,
-            error: { code: -32603, message: err.message }
-          }) + '\n'
-        );
+        process.stdout.write(JSON.stringify({ jsonrpc: '2.0', id: req.id, error: { code: -32603, message: err.message } }) + '\n');
       }
     } catch {}
   }
