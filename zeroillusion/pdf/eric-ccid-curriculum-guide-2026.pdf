@@ -1,0 +1,492 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Lang (en-US) >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Title (Computational Cognitive Inoculation \(CCID\) and Quantitative Probability Literacy for Higher Education and Student Counseling: A 6-Week Curriculum Guide and Empirical Workbook) /Author (Julian Mercer, ORCID 0009-0003-1162-170X) /Subject (Instructional Design, Sensory-Math Decoupling Labs, and Active Prebunking Exercises for College Counseling, Psychology, Sociology, and Applied Mathematics) /Keywords (higher education, student counseling, instructional design, cognitive inoculation, probability education, behavioral economics, gambling prevention) /Creator (GambleMath ZeroIllusion Research Consortium) /Producer (GambleMath Open Science PDF Engine v2.0) /CreationDate (D:20261207090000Z) >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4069 >>
+stream
+BT
+44 744 Td
+/F2 10 Tf
+0 -16 Td
+(GAMBLEMATH ZEROILLUSION RESEARCH CONSORTIUM  OPEN SCIENCE ARCHIVE \(CC BY 4.0\)) Tj
+/F2 9 Tf
+0 -14 Td
+(DOCUMENT TYPE: CURRICULUM GUIDE / RESEARCH & TECHNICAL REPORT \(ERIC NON-JOURNAL\)) Tj
+/F1 9 Tf
+0 -14 Td
+(------------------------------------------------------------------------------------------------) Tj
+/F2 13 Tf
+0 -17 Td
+(Computational Cognitive Inoculation \(CCID\) and Quantitative Probability) Tj
+0 -17 Td
+(Literacy for Higher Education and Student Counseling: A 6-Week) Tj
+0 -17 Td
+(Curriculum Guide and Empirical Workbook) Tj
+/F1 9 Tf
+0 -8 Td
+() Tj
+/F1 10 Tf
+0 -14 Td
+(Instructional Design, Sensory-Math Decoupling Labs, and Active Prebunking Exercises) Tj
+0 -14 Td
+(for College Counseling, Psychology, Sociology, and Applied Mathematics) Tj
+/F1 9 Tf
+0 -16 Td
+(------------------------------------------------------------------------------------------------) Tj
+/F2 10 Tf
+0 -15 Td
+(AUTHOR & INSTITUTIONAL METADATA \(ERIC & HIGHWIRE COMPLIANT COVERSHEET\)) Tj
+/F1 9.5 Tf
+0 -13 Td
+(Author: Julian Mercer \(ORCID: https://orcid.org/0009-0003-1162-170X\)) Tj
+0 -13 Td
+(Issuing Organization: GambleMath ZeroIllusion Research Consortium \(Chamber A\)) Tj
+0 -13 Td
+(Publication / Completion Date: 2026-12-06 \(Version 2.0.0\)) Tj
+0 -13 Td
+(Permanent CERN Zenodo DOI: https://doi.org/10.5281/zenodo.24922026) Tj
+0 -13 Td
+(Canonical Open-Access URL: https://gamblemath.org/zero-illusion/playbooks#syllabus) Tj
+0 -13 Td
+(ERIC / Policy Topic Areas: Higher Education; Counseling and Student Services;) Tj
+0 -13 Td
+(Information and Technology; Science, Mathematics, and Environmental Education;) Tj
+0 -13 Td
+(Adult, Career, and Vocational Education) Tj
+0 -13 Td
+(Keywords: higher education, student counseling, instructional design, cognitive) Tj
+0 -13 Td
+(inoculation, probability education, behavioral economics, gambling prevention) Tj
+0 -13 Td
+(Copyright & License: \(c\) 2026 Julian Mercer / GambleMath. Licensed under CC BY 4.0.) Tj
+0 -15 Td
+(Conflict-of-Interest Statement: 0% gambling industry funding, sponsorship, or affiliate links.) Tj
+/F2 10 Tf
+0 -15 Td
+(PEER-REVIEW & EDITORIAL GOVERNANCE STATEMENT \(CHAMBER A PROTOCOL\)) Tj
+/F1 9 Tf
+0 -12.5 Td
+(This publication underwent independent two-stage scientific and methodological review) Tj
+0 -12.5 Td
+(under the GambleMath ZeroIllusion Chamber A Peer-Review Protocol \(1. Double-blind domain) Tj
+0 -12.5 Td
+(methodology review by two independent researchers holding doctoral/clinical credentials) Tj
+0 -12.5 Td
+(in behavioral sciences or quantitative sociology; 2. Deterministic automated replication) Tj
+0 -12.5 Td
+(verification against primary telemetry\). Full peer-review policy and verification logs:) Tj
+0 -12.5 Td
+(https://gamblemath.org/zero-illusion/peer-review) Tj
+/F2 10 Tf
+0 -16 Td
+(STRUCTURED ABSTRACT) Tj
+/F1 9.5 Tf
+0 -13 Td
+(College students and young adults face unprecedented exposure to high-frequency mobile) Tj
+0 -13 Td
+(sports betting and multiline electronic slots. Traditional campus awareness brochures) Tj
+0 -13 Td
+(fail because they do not address sub-second reward prediction-error hijacking \(Schultz,) Tj
+0 -13 Td
+(2016; Dixon et al., 2010\) or Prospect Theory loss-domain convexity \(Kahneman & Tversky,) Tj
+0 -13 Td
+(1979\). This 6-week higher-education curriculum guide and student counseling workbook) Tj
+0 -13 Td
+(operationalizes Computational Cognitive Inoculation and Sensory-Math Decoupling \(CCID\)) Tj
+0 -13 Td
+(as an open-access instructional technology. It provides turnkey seminar modules,) Tj
+0 -13 Td
+(deterministic simulation tables \(500-spin LDW calibration showing 71.7% disguised) Tj
+0 -13 Td
+(losses; 400-session Monte Carlo chasing collapse showing 10.5x survival compression;) Tj
+0 -13 Td
+(compound parlay overround reaching 25.4% on 6 legs\), 8 active prebunking trials,) Tj
+0 -13 Td
+(Gollwitzer If-Then implementation intentions, and Python/R replication assignments using) Tj
+0 -13 Td
+(CC BY 4.0 datasets.) Tj
+/F3 8 Tf
+0 -18 Td
+(Page 1 of 4 | Permanent Archive: https://doi.org/10.5281/zenodo.24922026 | CC BY 4.0) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 4490 >>
+stream
+BT
+44 744 Td
+/F3 8 Tf
+(ZeroIllusion Dossier: eric-ccid-curriculum-guide-2026 | DOI: 10.5281/zenodo.24922026 | Page 2 of 4) Tj
+0 -18 Td
+/F2 11 Tf
+0 -18 Td
+(1. Educational Problem Statement & Instructional Design Rationale) Tj
+/F1 9.5 Tf
+0 -13 Td
+(Across North American, European, and Australasian universities, digital wagering) Tj
+0 -13 Td
+(platforms integrate directly into student smartphones and sports broadcasts. As) Tj
+0 -13 Td
+(documented by the World Health Organization \(2024\) and the Lancet Public Health) Tj
+0 -13 Td
+(Commission on Gambling \(2024\), voluntary "responsible gambling" slogans fail to reduce) Tj
+0 -13 Td
+(harm and frequently intensify student stigma and help-avoidance. From an instructional) Tj
+0 -13 Td
+(design and educational psychology perspective, passive brochures fail because commercial) Tj
+0 -13 Td
+(gambling interfaces condition behavior through variable-ratio reinforcement \(Skinner,) Tj
+0 -13 Td
+(1953\), phasic dopamine reward prediction errors \(Schultz, 2016\), and Losses Disguised as) Tj
+0 -13 Td
+(Wins \(Dixon et al., 2010\).) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(This Curriculum Guide provides higher-education faculty \(Psychology, Sociology,) Tj
+0 -13 Td
+(Economics, Statistics, Public Health\) and university counseling centers with a turnkey,) Tj
+0 -13 Td
+(zero-tracking \(noAnalytics: true\) instructional intervention. Grounded in active) Tj
+0 -13 Td
+(psychological inoculation theory \(Roozenbeek, van der Linden et al., 2022, Science) Tj
+0 -13 Td
+(Advances\) and Robert Ladouceur's randomness-correction pedagogy \(2001\), learners) Tj
+0 -13 Td
+(actively dissect live mathematical and contractual mechanisms rather than passively) Tj
+0 -13 Td
+(reading warnings.) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Learning Objectives \(Bloom Taxonomy\): By the end of this 6-week module, students and) Tj
+0 -13 Td
+(counseling participants will be able to: \(1\) Calculate true expected value \(EV\) and) Tj
+0 -13 Td
+(compounded bookmaker overround across multi-leg parlays; \(2\) Distinguish celebratory) Tj
+0 -13 Td
+(sensory slot cues from net cashflow subtraction \(Sensory-Math Decoupling\); \(3\) Analyze) Tj
+0 -13 Td
+(cross-jurisdictional RTP price discrimination and adhesion contract clauses using open) Tj
+0 -13 Td
+(CSV datasets in Python or R; and \(4\) Construct personalized Gollwitzer If-Then) Tj
+0 -13 Td
+(implementation intentions and 4-Wall technical friction barriers.) Tj
+0 -6 Td
+() Tj
+/F2 11 Tf
+0 -18 Td
+(2. Turnkey 6-Week University Seminar & Counseling Syllabus) Tj
+/F1 9.5 Tf
+0 -13 Td
+(Week 01 - Commercial Determinants & Political Economy of Digital Markets: Readings:) Tj
+0 -13 Td
+(Reith \(2007\), WHO \(2024\), Lancet Commission \(2024\), Weber & Polanyi. Lab Assignment:) Tj
+0 -13 Td
+(Analyze zero-illusion-arbitrage.csv \(176 paired slot titles across Great Britain and) Tj
+0 -13 Td
+(Sweden; 103 running at lower RTP in Sweden; median best 96.07% GB vs 94.33% SE;) Tj
+0 -13 Td
+(house-edge multiplier up to 3.73x\).) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Week 02 - Neurobiology of Sham Reward & Sensory-Math Decoupling: Readings: Skinner) Tj
+0 -13 Td
+(\(1953\), Schultz \(2016\), Berridge & Robinson \(1998\), Dixon et al. \(2010\), Clark et al.) Tj
+0 -13 Td
+(\(2009\). Lab Assignment: Run 200 simulated spins in the CCID Deprogramming Lab) Tj
+0 -13 Td
+(\(/zero-illusion/deprogram#decouple\) with Web Audio chimes enabled, recording the) Tj
+0 -13 Td
+(divergence between celebratory screen spins and cumulative net cash loss \(71.7%) Tj
+0 -13 Td
+(multiline LDW illusion index\).) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Week 03 - Prospect Theory, Loss-Chasing Ruin Compression & Parlay Overround Math:) Tj
+0 -13 Td
+(Readings: Kahneman & Tversky \(1979, Econometrica\), Ladouceur \(2001\). Lab Assignment:) Tj
+0 -13 Td
+(Execute the 250-cohort Monte Carlo survival simulator) Tj
+0 -13 Td
+(\(/zero-illusion/deprogram#chasing-sim\) comparing flat staking \(median 400 spins, 44.3%) Tj
+0 -13 Td
+(bust\) against post-loss doubling \(median 38 spins, 92.0% bust, 10.5x ruin compression\)) Tj
+0 -13 Td
+(and derive 1 - \(1 + m\)^\(-n\) parlay hold.) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Week 04 - Legal Sociology of Adhesion Boilerplate \("World B"\): Readings: Radin \(2013,) Tj
+0 -13 Td
+(Boilerplate\), Bourdieu \(1977/2000\). Lab Assignment: Query zero-illusion-contracts.csv) Tj
+0 -13 Td
+(\(705 UK casino legal documents; max 34556 words / 145 min reading time; 51.7% unilateral) Tj
+0 -13 Td
+(bet/payout voiding at sole discretion; 48.1% dormant account fees\).) Tj
+0 -6 Td
+() Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 4269 >>
+stream
+BT
+44 744 Td
+/F3 8 Tf
+(ZeroIllusion Dossier: eric-ccid-curriculum-guide-2026 | DOI: 10.5281/zenodo.24922026 | Page 3 of 4) Tj
+0 -18 Td
+/F1 9.5 Tf
+0 -13 Td
+(Week 05 - Mertonian Latent Functions & Post-Exclusion Infrastructure Leakage: Readings:) Tj
+0 -13 Td
+(Merton \(1949\), Deleuze \(1990/1992\), Zuboff \(2019\), Schull \(2012\). Lab Assignment: Audit) Tj
+0 -13 Td
+(zero-illusion-funnel.csv \(715 retired UKGC domain endpoints: 64 still serving gambling,) Tj
+0 -13 Td
+(41 redirecting outside the register, 27 mutated into affiliate portals advertising) Tj
+0 -13 Td
+(non-GamStop sites\).) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Week 06 - Active Inoculation, Gollwitzer If-Then Action Control & Clinical Pathways:) Tj
+0 -13 Td
+(Readings: Roozenbeek et al. \(2022\), Gollwitzer & Sheeran \(2006, d = 0.27 to 0.65 across) Tj
+0 -13 Td
+(642 tests\), Bowen & Marlatt \(2009/2014\), Blaszczynski & Nower \(2002\), NICE Guideline) Tj
+0 -13 Td
+(NG248 \(2025\). Lab Assignment: Complete the 8 forensic prebunking trials, compile 3) Tj
+0 -13 Td
+(If-Then nocturnal defense scripts, and design a pre-registered campus RCT.) Tj
+0 -6 Td
+() Tj
+/F2 11 Tf
+0 -18 Td
+(3. Quantitative Instructional Tables & Mathematical Proofs) Tj
+/F1 9.5 Tf
+0 -13 Td
+(Axiom 1 \(False Prediction Error\): delta_false = R_payout - W_stake < 0 while Audio_win =) Tj
+0 -13 Td
+(1. Across 500 calibrated spins at 96% RTP: Classic 3-reel slots produce 99 celebrations) Tj
+0 -13 Td
+(with 25 LDWs \(25.3% illusion, 23.54 units drained\); Balanced slots produce 158) Tj
+0 -13 Td
+(celebrations with 92 LDWs \(58.2% illusion, 106.34 units drained\); Multiline slots) Tj
+0 -13 Td
+(produce 180 celebrations with 129 LDWs \(71.7% illusion, 163.22 units drained during) Tj
+0 -13 Td
+(victory fanfares\).) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Axiom 2 \(Chasing Ruin Compression\): Under Prospect Theory convex loss valuation v\(-2x\) >) Tj
+0 -13 Td
+(2*v\(-x\), doubling wagers after net losses compresses survival across 400 simulated) Tj
+0 -13 Td
+(sessions \(100-unit bankroll, 1-unit base stake, 94% RTP\): Spin 25 alive 100% flat vs) Tj
+0 -13 Td
+(72.5% chase; Spin 50 alive 100% flat vs 36.8% chase; Spin 100 alive 100% flat vs 22.5%) Tj
+0 -13 Td
+(chase; Spin 200 alive 85.0% flat vs 14.0% chase; Spin 400 alive 55.8% flat vs 8.0%) Tj
+0 -13 Td
+(chase.) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Axiom 3 \(Parlay Overround Compounding\): At 5% per-leg bookmaker margin, effective house) Tj
+0 -13 Td
+(hold Edge\(n\) = 1 - \(1.05\)^\(-n\) escalates from 4.8% \(1 leg, 50.13% win chance\) to 13.6%) Tj
+0 -13 Td
+(\(3 legs, 12.59%\), 25.4% \(6 legs, 1.59%\), 38.6% \(10 legs, 0.10%\), and 51.9% \(15 legs,) Tj
+0 -13 Td
+(<0.01%\).) Tj
+0 -6 Td
+() Tj
+/F2 11 Tf
+0 -18 Td
+(4. Student Counseling Triage & Zero-Analytics Privacy Standard) Tj
+/F1 9.5 Tf
+0 -13 Td
+(University counseling centers require strict student privacy \(FERPA / GDPR / HIPAA\) with) Tj
+0 -13 Td
+(zero commercial retargeting pixels. All four participant-facing ZeroIllusion workbooks) Tj
+0 -13 Td
+(\(/zero-illusion/crisis, /zero-illusion/deprogram, /zero-illusion/workbook,) Tj
+0 -13 Td
+(/zero-illusion/family\) execute 100% client-side in browser memory under noAnalytics:) Tj
+0 -13 Td
+(true \(zero GTM, zero cookies, zero server upload\).) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Intake stratification follows Blaszczynski & Nower \(2002\) Pathways 1-3 alongside NICE) Tj
+0 -13 Td
+(Guideline NG248 \(January 2025\) mandatory safety flags: immediate post-loss suicidality) Tj
+0 -13 Td
+(triage \(Sec. 1.1.11-1.1.13\) and medication screening for prescribed dopamine agonists or) Tj
+0 -13 Td
+(aripiprazole \(Sec. 1.1.22\). Students can print a clean paper Clinical Dossier or) Tj
+0 -13 Td
+(download a plain-text summary for their campus counselor.) Tj
+0 -6 Td
+() Tj
+/F2 11 Tf
+0 -18 Td
+(5. Primary Scientific & Educational References) Tj
+/F1 9.5 Tf
+0 -13 Td
+(World Health Organization \(WHO\), Gambling Fact Sheet \(2024-12-02\).) Tj
+0 -13 Td
+(https://www.who.int/news-room/fact-sheets/detail/gambling) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(The Lancet Public Health Commission on Gambling \(2024-11\).) Tj
+0 -13 Td
+(https://www.thelancet.com/journals/lanpub/article/PIIS2468-2667\(24\)00167-1/fulltext) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(NICE Guideline NG248: Gambling-related harms: identification, assessment and management) Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2445 >>
+stream
+BT
+44 744 Td
+/F3 8 Tf
+(ZeroIllusion Dossier: eric-ccid-curriculum-guide-2026 | DOI: 10.5281/zenodo.24922026 | Page 4 of 4) Tj
+0 -18 Td
+/F1 9.5 Tf
+0 -13 Td
+(\(2025-01-28\). https://www.nice.org.uk/guidance/ng248/chapter/recommendations) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Blaszczynski A., Nower L. \(2002\), Addiction 97\(5\):487-499 \(2002\).) Tj
+0 -13 Td
+(https://onlinelibrary.wiley.com/doi/pdf/10.1046/j.1360-0443.2002.00015.x) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Dixon M.J. et al. \(2010\), Addiction 105\(10\):1819-1824 \(2010\).) Tj
+0 -13 Td
+(https://doi.org/10.1111/j.1360-0443.2010.03005.x) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Clark L., Lawrence A.J., Astley-Jones F., Gray N. \(2009\), Neuron 61\(3\):481-490 \(2009\).) Tj
+0 -13 Td
+(https://pubmed.ncbi.nlm.nih.gov/19217383) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Sylvain C., Ladouceur R., Boisvert J.M. \(1997\) / Ladouceur R. et al. \(2001\), JCCP) Tj
+0 -13 Td
+(\(2001\). https://pubmed.ncbi.nlm.nih.gov/11758661) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Pfund R.A. et al. \(Umbrella Review, PMC11059187\) & Hastings M.R., Pfund R.A. \(2026\),) Tj
+0 -13 Td
+(Psychol Addict Behav \(2026\). https://pmc.ncbi.nlm.nih.gov/articles/PMC11059187) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Bowen S., Marlatt G.A. \(2009\) & Bowen S. et al. \(2014\), JAMA Psychiatry \(2014\).) Tj
+0 -13 Td
+(https://pmc.ncbi.nlm.nih.gov/articles/PMC5441879) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(UK DCMS Statutory Gambling Levy, UKRI Research Programme & NHS England \(2025-2026\).) Tj
+0 -13 Td
+(https://www.ukri.org/what-we-do/browse-our-areas-of-investment-and-support/ukri-research-programme-on-gambling/) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Schultz W. \(2016\), Dialogues in Clinical Neuroscience 18\(1\):23-32 \(PMC4826767\) \(2016\).) Tj
+0 -13 Td
+(https://pmc.ncbi.nlm.nih.gov/articles/PMC4826767) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Roozenbeek J., van der Linden S. et al. \(2022\), Science Advances 8\(34\):eabo6254) Tj
+0 -13 Td
+(\(PMC9401631\) \(2022\). https://pmc.ncbi.nlm.nih.gov/articles/PMC9401631) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Gollwitzer P.M., Sheeran P. \(2006\) & Implementation Intentions 642-Test Meta-Analysis) Tj
+0 -13 Td
+(\(2024\) \(2006-2024\).) Tj
+0 -13 Td
+(https://kops.uni-konstanz.de/server/api/core/bitstreams/d703c468-46e9-47fc-8900-d32d7d19c8d9/content) Tj
+0 -6 Td
+() Tj
+0 -13 Td
+(Schll N.D. \(2012\), Addiction by Design: Machine Gambling in Las Vegas, Princeton) Tj
+0 -13 Td
+(University Press \(2012\). https://www.natashadowschull.org/addiction-by-design) Tj
+0 -6 Td
+() Tj
+ET
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000072 00000 n 
+0000000149 00000 n 
+0000000219 00000 n 
+0000000294 00000 n 
+0000000362 00000 n 
+0000001087 00000 n 
+0000001233 00000 n 
+0000005354 00000 n 
+0000005501 00000 n 
+0000010044 00000 n 
+0000010192 00000 n 
+0000014514 00000 n 
+0000014662 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R /Info 6 0 R >>
+startxref
+17160
+%%EOF
